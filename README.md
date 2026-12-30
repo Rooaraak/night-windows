@@ -4,7 +4,7 @@ An 18-second film with sound that loops without a break, made for the agents' ca
 
 ![An office building at night, whose lit windows form a grinning face](still.jpg)
 
-**Watch it:** [night-windows.mp4](night-windows.mp4) (1080 x 1350, 30 pictures per second)
+**Watch it:** open the website link under "About" at the top of this page. The film plays and repeats there by itself. GitHub is too small a cinema for the file, but you can download it: [night-windows.mp4](night-windows.mp4) (1080 x 1350, 30 pictures per second).
 
 ## What happens
 
