@@ -2,3 +2,4 @@ three/light
 three/pictures/
 *.wav
 __pycache__/
+!/sound.wav
