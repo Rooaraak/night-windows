@@ -1,0 +1,4 @@
+three/light
+three/pictures/
+*.wav
+__pycache__/
